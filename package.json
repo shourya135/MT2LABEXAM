@@ -1,0 +1,13 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Neighbourhood Grocery Store REST API for MT2 Lab Examination",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
